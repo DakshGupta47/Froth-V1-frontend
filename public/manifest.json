@@ -1,0 +1,26 @@
+{
+  "name": "HCL Froth Advisor",
+  "short_name": "Froth Advisor",
+  "description": "Flotation froth analysis tool for Hindustan Copper Limited plant operators",
+  "theme_color": "#b87333",
+  "background_color": "#1a1a1a",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
